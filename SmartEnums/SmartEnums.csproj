@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\SmartEnumGenerator\SmartEnumGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ardalis.SmartEnum" Version="8.2.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <!-- Émet les fichiers générés dans obj/Debug/net10.0/Generated/ -->
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>$(BaseIntermediateOutputPath)Generated</CompilerGeneratedFilesOutputPath>
+
+    <!-- Désactive la génération des GlobalUsings -->
+    <GenerateGlobalUsings>false</GenerateGlobalUsings>
+
+    <!-- Active le débogage des générateurs -->
+    <EnableSourceControlManager>true</EnableSourceControlManager>
+    <SourceGeneratorsDebug>true</SourceGeneratorsDebug>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
