@@ -7,4 +7,5 @@ public class Class
 
 
 
+FilleEnum filleEnum = FilleEnum.Martine;
 }
