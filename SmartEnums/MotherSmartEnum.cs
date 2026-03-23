@@ -1,5 +1,6 @@
 using System.Reflection.Metadata;
 using Ardalis.SmartEnum;
+using Mapster;
 
 namespace SmartEnums;
 

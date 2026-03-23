@@ -5,7 +5,9 @@
 
   <ItemGroup>
     <PackageReference Include="Ardalis.SmartEnum" Version="8.2.0" />
+    <PackageReference Include="Mapster" Version="10.0.3" />
   </ItemGroup>
+  <PropertyGroup></PropertyGroup>
 
   <PropertyGroup>
     <!-- Émet les fichiers générés dans obj/Debug/net10.0/Generated/ -->
