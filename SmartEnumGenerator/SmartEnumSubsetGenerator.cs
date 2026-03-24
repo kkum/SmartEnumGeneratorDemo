@@ -152,7 +152,9 @@ public class SmartEnumSubsetGenerator : ISourceGenerator
           var declarator = syntaxRef.GetSyntax() as VariableDeclaratorSyntax;
           if (declarator?.Initializer?.Value is ObjectCreationExpressionSyntax objCreation)
           {
+#pragma warning disable CS8602 // Dereference of a possibly null reference.
             var args = objCreation.ArgumentList.Arguments.Select(a => a.ToString()).ToList();
+#pragma warning restore CS8602 // Dereference of a possibly null reference.
             fieldArgs[field] = args;
           }
           else if (declarator?.Initializer?.Value is ImplicitObjectCreationExpressionSyntax implicitObj)
@@ -193,7 +195,7 @@ public class SmartEnumSubsetGenerator : ISourceGenerator
       {
         var subsets = field
           .GetAttributes()
-          .Where(a => a.AttributeClass?.Name == "SmSubsetAttribute")
+          .Where(a => a.AttributeClass?.Name == "SmartEnumSubsetAttribute")
           .Select(a =>
           {
             var value = a.ConstructorArguments[0].Value;

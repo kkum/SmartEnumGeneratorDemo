@@ -1,6 +1,5 @@
-using System.Reflection.Metadata;
 using Ardalis.SmartEnum;
-using Mapster;
+using SmartEnumGenerator.Attributes;
 
 namespace SmartEnums;
 
@@ -17,17 +16,19 @@ public sealed class MotherSmartEnum : SmartEnum<MotherSmartEnum, char>
   public string Surnom { get; }
   public int Age { get; }
 
-  [SmSubsetAttribute(GenreEnfant.FILLE)]
+  [SmartEnumSubset(GenreEnfant.FILLE)]
   public static readonly MotherSmartEnum Martine = new("Martine", 'M', "Titine", 51);
+  public static readonly MotherSmartEnum Jeanne = new("Jeanne", 'J', "jaja", 46);
 
-  [SmSubsetAttribute(GenreEnfant.GARS)]
+  [SmartEnumSubset(GenreEnfant.GARS)]
+  public static readonly MotherSmartEnum Marcel = new("Marcel", 'M', "Mal", 22);
   public static readonly MotherSmartEnum Jean = new("Jean", 'J', "Jon", 22);
 
-  private MotherSmartEnum(string name, char value, string Surnom, int Age)
+  private MotherSmartEnum(string name, char value, string surnom, int age)
     : base(name, value)
   {
-    this.Surnom = Surnom;
-    this.Age = Age;
+    Surnom = surnom;
+    Age = age;
   }
 }
 

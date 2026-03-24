@@ -1,13 +1,13 @@
 using System;
 
-namespace SmartEnums;
+namespace SmartEnumGenerator.Attributes;
 
 [AttributeUsage(AttributeTargets.Field, AllowMultiple = true)]
-public sealed class SmSubsetAttribute : Attribute
+public sealed class SmartEnumSubsetAttribute : Attribute
 {
   public object Subset { get; }
 
-  public SmSubsetAttribute(object subset) => Subset = subset;
+  public SmartEnumSubsetAttribute(object subset) => Subset = subset;
 }
 
 [AttributeUsage(AttributeTargets.Class)]

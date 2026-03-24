@@ -14,10 +14,10 @@ public class SmartEnumSubsetGeneratorTests
 using System;
 
 [AttributeUsage(AttributeTargets.Field, AllowMultiple = true)]
-public sealed class SmSubsetAttribute : Attribute
+public sealed class SmartEnumSubsetAttribute : Attribute
 {
     public TypeMetierSubset Subset { get; }
-    public SmSubsetAttribute(TypeMetierSubset subset) => Subset = subset;
+    public SmartEnumSubsetAttribute(TypeMetierSubset subset) => Subset = subset;
 }
 
 [AttributeUsage(AttributeTargets.Class)]
@@ -38,11 +38,11 @@ public sealed class MetierEnum : SmartEnum<MetierEnum, char>
     public string Abbreviation { get; }
     public int Code { get; }
 
-    [SmSubset(TypeMetierSubset.MetierManuel)]
-    [SmSubset(TypeMetierSubset.MetierIntellectuel)]
+    [SmartEnumSubset(TypeMetierSubset.MetierManuel)]
+    [SmartEnumSubset(TypeMetierSubset.MetierIntellectuel)]
     public static readonly MetierEnum Realisateur = new(\""Realisateur\"", 'R', \""Réal\"", 1);
 
-    [SmSubset(TypeMetierSubset.MetierManuel)]
+    [SmartEnumSubset(TypeMetierSubset.MetierManuel)]
     public static readonly MetierEnum Monteur = new(\""Monteur\"", 'M', \""Mon\"", 2);
 
     private MetierEnum(string name, char value, string abbreviation, int code)

@@ -1,4 +1,5 @@
 using Ardalis.SmartEnum;
+using SmartEnumGenerator.Attributes;
 
 namespace SmartEnums;
 
@@ -14,13 +15,13 @@ public sealed class MetierEnum : SmartEnum<MetierEnum, string>
   public string Abbreviation { get; }
   public int Code { get; }
 
-  [SmSubsetAttribute(TypeMetierSubset.METIER_MANUEL)]
-  [SmSubsetAttribute(TypeMetierSubset.METIER_INTELLO)]
+  [SmartEnumSubset(TypeMetierSubset.METIER_MANUEL)]
+  [SmartEnumSubset(TypeMetierSubset.METIER_INTELLO)]
   public static readonly MetierEnum Realisateur = new("Realisateur", "r", "Réal", 1);
 
-  [SmSubsetAttribute(TypeMetierSubset.METIER_INTELLO)]
+  [SmartEnumSubset(TypeMetierSubset.METIER_INTELLO)]
   public static readonly MetierEnum Producteur = new("Realisateur", "P", "Réal", 1);
-  [SmSubsetAttribute(TypeMetierSubset.METIER_MANUEL)]
+  [SmartEnumSubset(TypeMetierSubset.METIER_MANUEL)]
   public static readonly MetierEnum Monteur = new("Monteur", "M", "Mon", 2);
 
   private MetierEnum(string name, string value, string abbreviation, int code)
@@ -30,5 +31,3 @@ public sealed class MetierEnum : SmartEnum<MetierEnum, string>
     Code = code;
   }
 }
-
-p
