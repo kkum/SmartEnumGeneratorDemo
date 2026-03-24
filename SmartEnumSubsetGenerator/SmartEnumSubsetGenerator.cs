@@ -8,6 +8,8 @@ using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
 
+namespace SmartEnumSubsetGenerator;
+
 [Generator]
 public class SmartEnumSubsetGenerator : ISourceGenerator
 {
@@ -45,7 +47,7 @@ public class SmartEnumSubsetGenerator : ISourceGenerator
       )
     );
 
-    if (!(context.SyntaxReceiver is SmartEnumReceiver receiver))
+    if (context.SyntaxReceiver is not SmartEnumReceiver receiver)
     {
       context.ReportDiagnostic(
         Diagnostic.Create(

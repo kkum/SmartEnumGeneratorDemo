@@ -1,6 +1,6 @@
 using System;
 
-namespace SmartEnumGenerator.Attributes;
+namespace SmartEnumSubsetGenerator.Attributes;
 
 [AttributeUsage(AttributeTargets.Field, AllowMultiple = true)]
 public sealed class SmartEnumSubsetAttribute : Attribute
@@ -9,6 +9,3 @@ public sealed class SmartEnumSubsetAttribute : Attribute
 
   public SmartEnumSubsetAttribute(object subset) => Subset = subset;
 }
-
-[AttributeUsage(AttributeTargets.Class)]
-public sealed class SmartEnumRootAttribute : Attribute { }

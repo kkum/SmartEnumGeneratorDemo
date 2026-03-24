@@ -1,5 +1,5 @@
 using Ardalis.SmartEnum;
-using SmartEnumGenerator.Attributes;
+using SmartEnumSubsetGenerator.Attributes;
 
 namespace SmartEnums;
 
