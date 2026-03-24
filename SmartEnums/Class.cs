@@ -5,8 +5,8 @@ namespace SmartEnums;
 
 public class Class
 {
-
-var Martine = FilleEnum.Martine.Surnom;
-
-
+    public void Test()
+    {
+        var martine = FilleEnum.Martine.Surnom;
+    }
 }

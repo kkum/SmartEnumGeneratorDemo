@@ -1,6 +1,19 @@
 {
   "workbench.colorCustomizations": {
     "window.customTitleBarVisibility": "auto",
-    "window.titleBarStyle": "custom"
+    "window.titleBarStyle": "custom",
+    "titleBar.activeBackground": "#27015C",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#13002E",
+    "titleBar.inactiveForeground": "#FFFFFF",
+    "tab.inactiveBackground": "#1F014A",
+    "tab.activeBackground": "#27015C",
+    "tab.hoverBackground": "#27015C",
+    "tab.unfocusedHoverBackground": "#27015C",
+    "editorGroupHeader.tabsBackground": "#1F014A",
+    "titleBar.border": "#1F014A",
+    "sideBarTitle.background": "#1F014A",
+    "activityBar.background": "#6DA7F9",
+    "activityBar.foreground": "#000000"
   }
 }

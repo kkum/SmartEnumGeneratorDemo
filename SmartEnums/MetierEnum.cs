@@ -3,7 +3,7 @@ using Ardalis.SmartEnum;
 namespace SmartEnums;
 
 [SmartEnumRoot]
-public sealed class MetierEnum : SmartEnum<MetierEnum, char>
+public sealed class MetierEnum : SmartEnum<MetierEnum, string>
 {
   internal struct TypeMetierSubset
   {
@@ -16,15 +16,19 @@ public sealed class MetierEnum : SmartEnum<MetierEnum, char>
 
   [SmSubsetAttribute(TypeMetierSubset.METIER_MANUEL)]
   [SmSubsetAttribute(TypeMetierSubset.METIER_INTELLO)]
-  public static readonly MetierEnum Realisateur = new("Realisateur", 'R', "Réal", 1);
+  public static readonly MetierEnum Realisateur = new("Realisateur", "r", "Réal", 1);
 
+  [SmSubsetAttribute(TypeMetierSubset.METIER_INTELLO)]
+  public static readonly MetierEnum Producteur = new("Realisateur", "P", "Réal", 1);
   [SmSubsetAttribute(TypeMetierSubset.METIER_MANUEL)]
-  public static readonly MetierEnum Monteur = new("Monteur", 'M', "Mon", 2);
+  public static readonly MetierEnum Monteur = new("Monteur", "M", "Mon", 2);
 
-  private MetierEnum(string name, char value, string abbreviation, int code)
+  private MetierEnum(string name, string value, string abbreviation, int code)
     : base(name, value)
   {
     Abbreviation = abbreviation;
     Code = code;
   }
 }
+
+p
